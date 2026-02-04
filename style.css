@@ -1,0 +1,67 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+#chart {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+
+#chart text {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  pointer-events: none;
+  user-select: none;
+}
+
+.year-legend-bar text {
+  fill: white;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  font-weight: 600;
+}
+
+
+.bubble {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bubble:hover {
+  opacity: 1 !important;
+  stroke-width: 2px !important;
+  stroke: #000 !important;
+  filter: drop-shadow(0 0 3px rgba(0,0,0,0.3));
+}
+
+.category-lines line {
+  pointer-events: none;
+}
+
+
+.legend-label {
+  font-weight: 600;
+}
+
+.legend-range {
+  font-style: italic;
+}
